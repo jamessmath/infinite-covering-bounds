@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+✔ [1450/1460] Built Infinite.Basic
+✔ [1451/1460] Built Infinite.Trace
+✔ [1452/1460] Built Infinite.Five
+✔ [1453/1460] Built Infinite.Incidence
+✔ [1454/1460] Built Infinite.Projection
+✔ [1455/1460] Built Infinite.Groups
+✔ [1456/1460] Built Infinite.Determinant
+✔ [1457/1460] Built Infinite.Moments
+✔ [1458/1460] Built Infinite.Lower
+✔ [1459/1460] Built Infinite
+Build completed successfully.

@@ -1,0 +1,53 @@
+def Infinite.Covers : {α : Type} → {b : ℕ} → ℕ → ℕ → (Fin b → Finset α) → Prop :=
+fun {α} {b} k t B => (∀ (i : Fin b), (B i).card = k) ∧ ∀ (S : Finset α), S.card = t → ∃ i, S ⊆ B i
+def Infinite.sig : {X I : Type} → [inst : DecidableEq X] → [inst : Fintype I] → (I → Finset X) → X → Finset I :=
+fun {X I} [DecidableEq X] [Fintype I] B x => {i | x ∈ B i}
+Infinite.lower : ∀ (s : ℕ), 0 < s → ∀ (b : ℕ) (B : Fin b → Finset (Fin (45 * s))), Infinite.Covers (25 * s) 4 B → 22 ≤ b
+Infinite.lower_general : ∀ (s : ℕ),
+  0 < s →
+    ∀ (X : Type) [inst : Fintype X],
+      Fintype.card X = 45 * s → ∀ (b : ℕ) (B : Fin b → Finset X), Infinite.Covers (25 * s) 4 B → 22 ≤ b
+Infinite.pair_lower : ∀ (s : ℕ),
+  0 < s →
+    ∀ (X : Type) [inst : Fintype X] [inst_1 : DecidableEq X],
+      Fintype.card X = 45 * s →
+        ∀ (b : ℕ) (B : Fin b → Finset X),
+          (∀ (i : Fin b), (B i).card = 25 * s) →
+            (∀ (x y : X), x ≠ y → 6 ≤ (Infinite.sig B x ∩ Infinite.sig B y).card) → 22 ≤ b
+'Infinite.Covers' depends on axioms: [propext, Quot.sound]
+'Infinite.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.det_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.nonsquare' depends on axioms: [propext, Quot.sound]
+'Infinite.quotient_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.sig' depends on axioms: [propext, Quot.sound]
+'Infinite.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.bit' depends on axioms: [propext, Quot.sound]
+'Infinite.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.den' depends on axioms: [propext]
+'Infinite.minorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.intersections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.gram_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.lower_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.ip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.ip_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.ip_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.ip_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.proj_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infinite.sharp_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
